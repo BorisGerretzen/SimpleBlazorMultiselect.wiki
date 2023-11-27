@@ -11,3 +11,5 @@ This is a list of the properties the component supports and what they do:
 | FilterPredicate | Func<TItem, string, bool>? | -                                        | A function that determines whether a given item matches the filter string. Default implementation checks if the item's string representation contains the filter string, case-insensitive. |
 | Virtualize | bool | false                                    | Whether or not the virtualize component should be used to render the options. |
 | IsMultiSelect | bool | true                                     | Whether or not the multiselect should allow multiple selected values. |
+| Class | string? | - | Additional CSS classes to apply to the dropdown. |
+| Style | string? | - | Additional CSS style to apply to the dropdown. |
